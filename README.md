@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Anubhav Chauhan! 👋
 
-<!--
-**anubhav25bsa10160-ux/anubhav25bsa10160-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Cloud Computing) | First Year
+🏫 VIT Bhopal University | Reg No: 25BSA10160
+📍 Madhya Pradesh, India
 
-Here are some ideas to get you started:
+## About Me
+I am a first-year B.Tech student specialising in 
+Cloud Computing at VIT Bhopal University. I hope 
+to learn cloud infrastructure, cybersecurity, and 
+modern software development over the next four years.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Profiles
+- 🔗 LinkedIn: linkedin.com/in/anubhav-chauhan-593a323a8
+- 📊 Kaggle: kaggle.com/anubhavchauhan24
+
+## Goals
+- Learn Python and Cloud Technologies
+- Build real-world projects
+- Earn industry certifications
