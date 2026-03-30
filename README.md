@@ -11,8 +11,8 @@ to learn cloud infrastructure, cybersecurity, and
 modern software development over the next four years.
 
 ## My Profiles
-- 🔗 LinkedIn: linkedin.com/in/anubhav-chauhan-593a323a8
-- 📊 Kaggle: kaggle.com/anubhavchauhan24
+- 🔗 LinkedIn: [Anubhav Chauhan](linkedin.com/in/anubhav-chauhan-593a323a8)
+- 📊 Kaggle: [anubhavchauhan24](kaggle.com/anubhavchauhan24)
 
 ## Goals
 - Learn Python and Cloud Technologies
